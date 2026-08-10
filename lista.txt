@@ -1,0 +1,12 @@
+ O volume na unidade C n∆o tem nome.
+ O N£mero de SÇrie do Volume Ç EAC6-D32B
+
+ Pasta de C:\Repositorio-02-2026
+
+10/08/2026  18:31    <DIR>          .
+10/08/2026  18:31    <DIR>          ..
+10/08/2026  18:20               314 .gitignore
+10/08/2026  18:31                 0 lista.txt
+10/08/2026  18:20                21 README.md
+               3 arquivo(s)            335 bytes
+               2 pasta(s)   313.825.640.448 bytes dispon°veis
